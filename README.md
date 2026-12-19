@@ -1,86 +1,50 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Assets/KALMIX-Logo-dark.png">
-    <img src="Assets/KALMIX-Logo.png" alt="Kalmix" width="260">
-  </picture>
+<p align="left">
+  <a href="https://www.kalmixtech.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="Assets/KALMIX-Logo-dark.png">
+      <img src="Assets/KALMIX-Logo.png" width="144" height="22" alt="Kalmix">
+    </picture>
+  </a>
 </p>
 
-<h3 align="center">Hardware Documentation Repository</h3>
+# Kalmix Hardware
 
-<p align="center">
-  Technical specifications, mechanical drawings, interface schematics, compliance documents,<br>
-  and protocol references for the Kalmix GNSS product line.
-</p>
+Datasheets, mechanical drawings, interface and protocol references, and compliance documents for Kalmix GNSS hardware.
 
-<p align="center">
-  <a href="https://www.kalmixtech.com">Website</a> ·
-  <a href="https://www.kalmixtech.com/pages/documentation">Documentation</a> ·
-  <a href="https://github.com/KalmixTech/Kalmix-Toolkit">Developer Toolkit</a>
-</p>
-
----
+[Find files by model](#product-index) · [Choose a receiver or module](https://www.kalmixtech.com/pages/gnss-receiver-guide?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme01_v01) · [Online documentation](https://www.kalmixtech.com/pages/documentation)
 
 ## Product Index
 
-| Product | Product Page | Datasheet | Interface | Mechanical | Protocol | Compliance |
-|---|---|---|---|---|---|---|
-| **[SCOUT PRO](SCOUT-PRO/)** | [View Product](https://www.kalmixtech.com/products/kalmix-scout-pro) | [Datasheet](SCOUT-PRO/Datasheet/) | [Interface](SCOUT-PRO/Interface/) | [Mechanical](SCOUT-PRO/Mechanical/) | [Protocol](SCOUT-PRO/Protocol/) | [Compliance](SCOUT-PRO/Compliance/) |
-| **[SCOUT](SCOUT/)** | [View Product](https://www.kalmixtech.com/products/kalmix-scout) | [Datasheet](SCOUT/Datasheet/) | [Interface](SCOUT/Interface/) | [Mechanical](SCOUT/Mechanical/) | [Protocol](SCOUT/Protocol/) | [Compliance](SCOUT/Compliance/) |
-| **[GUIDE K35](GUIDE/)** | [View Product](https://www.kalmixtech.com/products/kalmix-guide-k35-gnss-module) | [Datasheet](GUIDE/Datasheet/) | [Interface](GUIDE/Interface/) | [Mechanical](GUIDE/Mechanical/) | [Protocol](GUIDE/Protocol/) | [Compliance](GUIDE/Compliance/) |
-| **[NOMAD K16](NOMAD/)** | [View Product](https://www.kalmixtech.com/products/kalmix-nomad-k16-gnss-module) | [Datasheet](NOMAD/Datasheet/) | [Interface](NOMAD/Interface/) | [Mechanical](NOMAD/Mechanical/) | [Protocol](NOMAD/Protocol/) | [Compliance](NOMAD/Compliance/) |
-| **[ZENITH](ZENITH/)** | [View Product](https://www.kalmixtech.com/products/kalmix-zenith-antenna) | [Datasheet](ZENITH/Datasheet/) | — | [Mechanical](ZENITH/Mechanical/) | — | [Compliance](ZENITH/Compliance/) |
+Open a model for document revisions, online guides, and setup or integration notes.
 
----
+### Integrated GNSS receivers
 
-## Repository Structure
+| Model | Engineering files |
+| :--- | :--- |
+| **[SCOUT PRO](SCOUT-PRO/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout-pro?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme02_v01) | [Datasheet PDF](SCOUT-PRO/Datasheet/SCOUT%20PRO%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT-PRO/Mechanical/) · [USB-C interface](SCOUT-PRO/Interface/) · [PAIR reference](SCOUT-PRO/Protocol/) · [Compliance](SCOUT-PRO/Compliance/) |
+| **[SCOUT](SCOUT/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme03_v01) | [Datasheet PDF](SCOUT/Datasheet/SCOUT%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT/Mechanical/) · [USB-C interface](SCOUT/Interface/) · [PAIR reference](SCOUT/Protocol/) · [Compliance](SCOUT/Compliance/) |
 
-Each product has its own top-level folder. Documents are organized into the following standard categories:
+### Embedded GNSS modules
 
-| Folder | Contents |
-|---|---|
-| **Compliance** | Regulatory declarations such as FCC SDoC, NDAA statements, CE documents, and other product compliance files |
-| **Datasheet** | Product-level specifications, performance data, ordering information, and electrical characteristics |
-| **Interface** | Electrical interface specifications, pinout diagrams, connector definitions, and reference schematics |
-| **Mechanical** | Dimensional drawings, tolerances, mounting information, material notes, and 3D CAD models |
-| **Protocol** | Proprietary command references, communication notes, and product-specific protocol documentation |
+| Model | Engineering files |
+| :--- | :--- |
+| **[GUIDE K35](GUIDE/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-guide-k35-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme04_v01) | [Datasheet PDF](GUIDE/Datasheet/GUIDE%20K35%20Datasheet.pdf) · [Dimensions](GUIDE/Mechanical/) · [Pinout](GUIDE/Interface/) · [PAIR reference](GUIDE/Protocol/) · [Compliance](GUIDE/Compliance/) |
+| **[NOMAD K16](NOMAD/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-nomad-k16-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme05_v01) | [Datasheet PDF](NOMAD/Datasheet/NOMAD%20K16%20Datasheet.pdf) · [Dimensions](NOMAD/Mechanical/) · [Pinout](NOMAD/Interface/) · [POLCFG reference](NOMAD/Protocol/) · [Compliance](NOMAD/Compliance/) |
 
-```text
-Kalmix-Hardware/
-│
-├── SCOUT-PRO/
-│   ├── Compliance/
-│   ├── Datasheet/
-│   ├── Interface/
-│   ├── Mechanical/
-│   └── Protocol/
-│
-├── SCOUT/
-│   ├── Compliance/
-│   ├── Datasheet/
-│   ├── Interface/
-│   ├── Mechanical/
-│   └── Protocol/
-│
-├── GUIDE/
-│   ├── Compliance/
-│   ├── Datasheet/
-│   ├── Interface/
-│   ├── Mechanical/
-│   └── Protocol/
-│
-├── NOMAD/
-│   ├── Compliance/
-│   ├── Datasheet/
-│   ├── Interface/
-│   ├── Mechanical/
-│   └── Protocol/
-│
-├── ZENITH/
-│   ├── Compliance/
-│   ├── Datasheet/
-│   └── Mechanical/
-│
-├── Assets/
-│   ├── KALMIX-Logo.png
-│   └── KALMIX-Logo-dark.png
-└── README.md
+### GNSS surveying antenna
+
+| Model | Engineering files |
+| :--- | :--- |
+| **[ZENITH](ZENITH/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-zenith-antenna?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme06_v01) | [Datasheet PDF](ZENITH/Datasheet/ZENITH%20Technical%20Datasheet.pdf) · [Dimensions](ZENITH/Mechanical/) · [Compliance](ZENITH/Compliance/) |
+
+## Set up SCOUT or SCOUT PRO
+
+- **Android** · [Connect your receiver](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-android) · [Download SCOPE](https://github.com/KalmixTech/Kalmix-SCOPE/releases/latest)
+- **Windows** · [Connect your receiver](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-windows) · [Download TRACE](https://github.com/KalmixTech/Kalmix-TRACE/releases/latest)
+- **ROS 2 Jazzy** · [Connect your receiver](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-ros2) · [ROS RTK Bridge](https://github.com/KalmixTech/kalmix-ros-rtk-bridge)
+
+[USB drivers and utilities](https://www.kalmixtech.com/blogs/doc-scout-series/tools-utilities)
+
+## Integration and support
+
+[Integration workflows](https://www.kalmixtech.com/pages/integrations) · [Developer Toolkit](https://github.com/KalmixTech/Kalmix-Toolkit) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme07_v01)
