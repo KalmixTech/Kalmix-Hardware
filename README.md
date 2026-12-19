@@ -9,7 +9,7 @@
 
 # Kalmix Hardware
 
-*Datasheets, mechanical drawings, interface and protocol references, and compliance documents for Kalmix GNSS hardware.*
+*Datasheets, mechanical drawings, interface and protocol documentation, and compliance documents for Kalmix GNSS hardware.*
 
 [Find files by model](#product-index) · [Choose a receiver or module](https://www.kalmixtech.com/pages/gnss-receiver-guide?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme01_v01) · [Online documentation](https://www.kalmixtech.com/pages/documentation)
 
@@ -51,4 +51,12 @@ Open a model for document revisions, online guides, and setup or integration not
 
 ## Integration and support
 
-[Integration workflows](https://www.kalmixtech.com/pages/integrations) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme07_v01)
+[Integration workflows](https://www.kalmixtech.com/pages/integrations)
+
+---
+
+<div align="center">
+
+[KalmixTech on GitHub](https://github.com/KalmixTech) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme07_v01)
+
+</div>

@@ -21,12 +21,12 @@
 
 ## Engineering downloads
 
-| Reference | Files and online guides |
+| Category | Files and online guides |
 | :--- | :--- |
 | **Specifications** | [Datasheet PDF](Datasheet/GUIDE%20K35%20Datasheet.pdf) · [Specifications online](https://www.kalmixtech.com/blogs/doc-guide/specifications) |
 | **Mechanical** | [Dimensions PDF](Mechanical/GUIDE%20K35%20Mechanical%20Dimensions.pdf) · [Dimension drawing JPG](Mechanical/GUIDE%20K35%20Dimension%20Drawing.jpg) · [Mechanical guide](https://www.kalmixtech.com/blogs/doc-guide/mechanical-dimensions) |
 | **Interface** | [Pinout PDF](Interface/GUIDE%20K35%20Interface%20and%20Pinout.pdf) · [Pinout drawing JPG](Interface/GUIDE%20K35%20Pinout.jpg) · [Interface guide](https://www.kalmixtech.com/blogs/doc-guide/pinout-interfaces) |
-| **Protocol** | [PAIR reference PDF](Protocol/GUIDE%20K35%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-guide/protocol) |
+| **Protocol** | [Protocol PDF](Protocol/GUIDE%20K35%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-guide/protocol) |
 
 **Engineering PDF revision** · 2026-12-19
 
