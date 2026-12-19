@@ -22,7 +22,7 @@ Open a model for document revisions, online guides, and setup or integration not
 | Model | Engineering files |
 | :--- | :--- |
 | **[SCOUT PRO](SCOUT-PRO/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout-pro?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme02_v01) | [Datasheet PDF](SCOUT-PRO/Datasheet/SCOUT%20PRO%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT-PRO/Mechanical/) · [USB-C interface](SCOUT-PRO/Interface/) · [PAIR reference](SCOUT-PRO/Protocol/) · [Compliance](SCOUT-PRO/Compliance/) |
-| **[SCOUT](SCOUT/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme03_v01) | [Datasheet PDF](SCOUT/Datasheet/SCOUT%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT/Mechanical/) · [USB-C interface](SCOUT/Interface/) · [PAIR reference](SCOUT/Protocol/) · [Compliance](SCOUT/Compliance/) |
+| **[SCOUT](SCOUT/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme03_v01) | [Datasheet PDF](SCOUT/Datasheet/SCOUT%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT/Mechanical/) · [USB-C interface](SCOUT/Interface/) · [POLCFG reference](SCOUT/Protocol/) · [Compliance](SCOUT/Compliance/) |
 
 ### Embedded GNSS modules
 
@@ -47,4 +47,4 @@ Open a model for document revisions, online guides, and setup or integration not
 
 ## Integration and support
 
-[Integration workflows](https://www.kalmixtech.com/pages/integrations) · [Developer Toolkit](https://github.com/KalmixTech/Kalmix-Toolkit) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme07_v01)
+[Integration workflows](https://www.kalmixtech.com/pages/integrations) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme07_v01)
