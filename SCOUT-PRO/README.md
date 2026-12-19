@@ -21,12 +21,12 @@
 
 ## Engineering downloads
 
-| Reference | Files and online guides |
+| Category | Files and online guides |
 | :--- | :--- |
 | **Specifications** | [Datasheet PDF](Datasheet/SCOUT%20PRO%20Datasheet.pdf) · [Specifications online](https://www.kalmixtech.com/blogs/doc-scout-pro/specifications) |
 | **Mechanical** | [Dimensions PDF](Mechanical/SCOUT%20PRO%20Mechanical%20Specification.pdf) · [Housing STEP](Mechanical/SCOUT%20PRO.STEP) · [Mechanical guide](https://www.kalmixtech.com/blogs/doc-scout-series/mechanical) |
 | **Interface** | [USB-C pinout PDF](Interface/SCOUT%20PRO%20Interface%20Specification.pdf) · [Schematic PNG](Interface/SCOUT%20PRO%20Interface%20Reference%20Schematic.png) · [Interface guide](https://www.kalmixtech.com/blogs/doc-scout-series/interface) |
-| **Protocol** | [PAIR reference PDF](Protocol/SCOUT%20PRO%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-scout-pro/protocol) |
+| **Protocol** | [Protocol PDF](Protocol/SCOUT%20PRO%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-scout-pro/protocol) |
 
 **Engineering PDF revision** · 2026-12-19
 

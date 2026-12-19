@@ -21,7 +21,7 @@
 
 ## Engineering downloads
 
-| Reference | Files and online guides |
+| Category | Files and online guides |
 | :--- | :--- |
 | **Specifications** | [Datasheet PDF](Datasheet/ZENITH%20Technical%20Datasheet.pdf) · [Specifications online](https://www.kalmixtech.com/blogs/doc-zenith/specifications) |
 | **Mechanical** | [Dimensions PDF](Mechanical/ZENITH%20Mechanical%20Dimensions.pdf) · [Dimension drawing JPG](Mechanical/ZENITH%20Dimension%20Drawing.jpg) · [Mechanical guide](https://www.kalmixtech.com/blogs/doc-zenith/mechanical-dimensions) |

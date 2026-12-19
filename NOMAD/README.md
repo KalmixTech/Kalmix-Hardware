@@ -21,12 +21,12 @@
 
 ## Engineering downloads
 
-| Reference | Files and online guides |
+| Category | Files and online guides |
 | :--- | :--- |
 | **Specifications** | [Datasheet PDF](Datasheet/NOMAD%20K16%20Datasheet.pdf) · [Specifications online](https://www.kalmixtech.com/blogs/doc-nomad/specifications) |
 | **Mechanical** | [Dimensions PDF](Mechanical/NOMAD%20K16%20Mechanical%20Dimensions.pdf) · [Dimension drawing JPG](Mechanical/NOMAD%20K16%20Dimension%20Drawing.jpg) · [Mechanical guide](https://www.kalmixtech.com/blogs/doc-nomad/mechanical-dimensions) |
 | **Interface** | [Pinout PDF](Interface/NOMAD%20K16%20Interface%20and%20Pinout.pdf) · [Pinout drawing JPG](Interface/NOMAD%20K16%20Pinout.jpg) · [Interface guide](https://www.kalmixtech.com/blogs/doc-nomad/pinout-interfaces) |
-| **Protocol** | [POLCFG reference PDF](Protocol/NOMAD%20K16%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-nomad/protocol) |
+| **Protocol** | [Protocol PDF](Protocol/NOMAD%20K16%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-nomad/protocol) |
 
 **Engineering PDF revision** · 2026-12-19
 
