@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="Assets/KALMIX-Logo.png" alt="Kalmix" width="260">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Assets/KALMIX-Logo-dark.png">
+    <img src="Assets/KALMIX-Logo.png" alt="Kalmix" width="260">
+  </picture>
 </p>
 
 <h3 align="center">Hardware Documentation Repository</h3>
@@ -70,5 +73,6 @@ Kalmix-Hardware/
 │   └── Mechanical/
 │
 ├── Assets/
-│   └── KALMIX-Logo.png
+│   ├── KALMIX-Logo.png
+│   └── KALMIX-Logo-dark.png
 └── README.md
