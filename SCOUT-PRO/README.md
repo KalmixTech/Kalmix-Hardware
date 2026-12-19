@@ -1,6 +1,11 @@
-# SCOUT PRO
+<p>
+  <img align="right" width="112" src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" alt="SCOUT PRO receiver with its integrated USB-C cable">
+  <a href="https://www.kalmixtech.com/">
+    <img src="../Assets/KALMIX-Logo.png" width="160" height="25" alt="Kalmix">
+  </a>
+</p>
 
-<img align="right" width="112" src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" alt="SCOUT PRO receiver with its integrated USB-C cable">
+# SCOUT PRO
 
 Dual-band RTK receiver for robotics and field integration. Available in Standard RTK and RTK + DR.
 
@@ -35,3 +40,7 @@ Engineering PDFs were revised on **2026-12-19**. See the [SCOUT Series hardware 
 - **ROS 2** · [Connect over Linux serial and follow the verified bridge workflow](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-ros2).
 
 [USB drivers and utilities](https://www.kalmixtech.com/blogs/doc-scout-series/tools-utilities) · [Pole Mounting Kit V1.0 downloads and assembly](https://www.kalmixtech.com/blogs/doc-scout-series/accessories)
+
+---
+
+[KalmixTech on GitHub](https://github.com/KalmixTech) · [Hardware index](https://github.com/KalmixTech/Kalmix-Hardware#product-index) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation)
