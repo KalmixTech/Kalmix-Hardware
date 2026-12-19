@@ -4,9 +4,11 @@
 
 # SCOUT PRO
 
-**L1/L5 RTK GNSS receiver** for robotics and field integration. Available in Standard RTK and RTK + DR.
+**L1/L5 RTK GNSS receiver** for robotics and field integration.
 
-[Product overview](https://www.kalmixtech.com/blogs/doc-scout-pro/scout-pro-product-overview) · [Configurations &amp; pricing](https://www.kalmixtech.com/products/kalmix-scout-pro) · [Technical support](https://www.kalmixtech.com/pages/contact)
+**Standard RTK** 1 Hz · **RTK + DR** 10 Hz with a 6-axis IMU.
+
+[Product overview](https://www.kalmixtech.com/blogs/doc-scout-pro/scout-pro-product-overview) · [Configurations &amp; pricing](https://www.kalmixtech.com/products/kalmix-scout-pro?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_pro_p01_readme01_v01) · [Compare receivers](https://www.kalmixtech.com/pages/gnss-receiver-guide?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_pro_p01_readme02_v01#integrated-gnss-receivers) · [SCOUT docs](../SCOUT/)
 
 ## Engineering downloads
 
@@ -28,22 +30,16 @@
 
 ## Setup
 
-[Choose a setup path](https://www.kalmixtech.com/blogs/doc-scout-series/get-started) or go straight to the guide for your host.
+[Setup overview](https://www.kalmixtech.com/blogs/doc-scout-series/get-started) · [USB drivers and utilities](https://www.kalmixtech.com/blogs/doc-scout-series/tools-utilities)
 
-- **Android** · [Connect and verify the receiver with SCOPE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-android).
-- **Windows** · [Open the serial connection and check corrections with TRACE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-windows).
-- **ROS 2** · [Connect over Linux serial and follow the verified bridge workflow](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-ros2).
-
-[USB drivers and utilities](https://www.kalmixtech.com/blogs/doc-scout-series/tools-utilities)
+- **Android** · [Setup guide](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-android) · [SCOPE latest release](https://github.com/KalmixTech/Kalmix-SCOPE/releases/latest)
+- **Windows** · [Setup guide](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-windows) · [TRACE latest release](https://github.com/KalmixTech/Kalmix-TRACE/releases/latest)
+- **ROS 2 Jazzy** · [Setup guide](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-ros2) · [ROS RTK Bridge](https://github.com/KalmixTech/kalmix-ros-rtk-bridge)
 
 ## Mounting and accessories
 
 [Shared SCOUT Series hardware](https://www.kalmixtech.com/blogs/doc-scout-series/hardware-overview) · [Pole Mounting Kit V1.0 downloads and assembly](https://www.kalmixtech.com/blogs/doc-scout-series/accessories)
 
-<p align="left">
-  <img src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" width="128" height="128" alt="SCOUT PRO receiver with its integrated USB-C cable">
-</p>
-
 ---
 
-[KalmixTech on GitHub](https://github.com/KalmixTech) · [Hardware index](https://github.com/KalmixTech/Kalmix-Hardware#product-index) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation)
+[KalmixTech on GitHub](https://github.com/KalmixTech) · [Hardware index](https://github.com/KalmixTech/Kalmix-Hardware#product-index) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_pro_p01_readme03_v01)
