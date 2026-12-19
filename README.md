@@ -25,15 +25,15 @@ Open a model for document revisions, online guides, and setup or integration not
 
 | Model | Engineering files |
 | :--- | :--- |
-| **[SCOUT PRO](SCOUT-PRO/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout-pro?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme02_v01) | [Datasheet PDF](SCOUT-PRO/Datasheet/SCOUT%20PRO%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT-PRO/Mechanical/) · [USB-C interface](SCOUT-PRO/Interface/) · [PAIR reference](SCOUT-PRO/Protocol/) · [Compliance](SCOUT-PRO/Compliance/) |
-| **[SCOUT](SCOUT/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme03_v01) | [Datasheet PDF](SCOUT/Datasheet/SCOUT%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT/Mechanical/) · [USB-C interface](SCOUT/Interface/) · [POLCFG reference](SCOUT/Protocol/) · [Compliance](SCOUT/Compliance/) |
+| **[SCOUT PRO](SCOUT-PRO/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout-pro?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme02_v01) | [Datasheet PDF](SCOUT-PRO/Datasheet/SCOUT%20PRO%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT-PRO/Mechanical/) · [USB-C interface](SCOUT-PRO/Interface/) · [Protocol](SCOUT-PRO/Protocol/) · [Compliance](SCOUT-PRO/Compliance/) |
+| **[SCOUT](SCOUT/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-scout?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme03_v01) | [Datasheet PDF](SCOUT/Datasheet/SCOUT%20Datasheet.pdf) · [Dimensions &amp; STEP](SCOUT/Mechanical/) · [USB-C interface](SCOUT/Interface/) · [Protocol](SCOUT/Protocol/) · [Compliance](SCOUT/Compliance/) |
 
 ### Embedded GNSS modules
 
 | Model | Engineering files |
 | :--- | :--- |
-| **[GUIDE K35](GUIDE/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-guide-k35-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme04_v01) | [Datasheet PDF](GUIDE/Datasheet/GUIDE%20K35%20Datasheet.pdf) · [Dimensions](GUIDE/Mechanical/) · [Pinout](GUIDE/Interface/) · [PAIR reference](GUIDE/Protocol/) · [Compliance](GUIDE/Compliance/) |
-| **[NOMAD K16](NOMAD/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-nomad-k16-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme05_v01) | [Datasheet PDF](NOMAD/Datasheet/NOMAD%20K16%20Datasheet.pdf) · [Dimensions](NOMAD/Mechanical/) · [Pinout](NOMAD/Interface/) · [POLCFG reference](NOMAD/Protocol/) · [Compliance](NOMAD/Compliance/) |
+| **[GUIDE K35](GUIDE/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-guide-k35-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme04_v01) | [Datasheet PDF](GUIDE/Datasheet/GUIDE%20K35%20Datasheet.pdf) · [Dimensions](GUIDE/Mechanical/) · [Pinout](GUIDE/Interface/) · [Protocol](GUIDE/Protocol/) · [Compliance](GUIDE/Compliance/) |
+| **[NOMAD K16](NOMAD/)**<br>[Product page](https://www.kalmixtech.com/products/kalmix-nomad-k16-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_hardware_index_p04_readme05_v01) | [Datasheet PDF](NOMAD/Datasheet/NOMAD%20K16%20Datasheet.pdf) · [Dimensions](NOMAD/Mechanical/) · [Pinout](NOMAD/Interface/) · [Protocol](NOMAD/Protocol/) · [Compliance](NOMAD/Compliance/) |
 
 ### GNSS surveying antenna
 
