@@ -1,35 +1,37 @@
-# SCOUT PRO hardware documentation
+# SCOUT PRO
 
-Engineering downloads for the Kalmix SCOUT PRO integrated L1/L5 RTK GNSS receiver. The datasheet identifies the Standard RTK and RTK + DR configurations. The housing and USB-C interface references use the shared SCOUT Series design.
+<img align="right" width="156" src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" alt="SCOUT PRO receiver with its integrated USB-C cable">
 
-[Product and configurations](https://www.kalmixtech.com/products/kalmix-scout-pro) · [Online documentation](https://www.kalmixtech.com/blogs/doc-scout-pro/scout-pro-product-overview) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact)
+Dual-band RTK GNSS receiver for robotics and field integration, available in Standard RTK and RTK + DR configurations.
 
-## Engineering files
+[View configurations](https://www.kalmixtech.com/products/kalmix-scout-pro) · [Product overview](https://www.kalmixtech.com/blogs/doc-scout-pro/scout-pro-product-overview) · [Contact support](https://www.kalmixtech.com/pages/contact)
 
-| Resource | Downloads | Online reference |
+<br clear="right">
+
+## Engineering downloads
+
+| Reference | Download | Read online |
 | --- | --- | --- |
-| Datasheet | [PDF](Datasheet/SCOUT%20PRO%20Datasheet.pdf) | [Specifications](https://www.kalmixtech.com/blogs/doc-scout-pro/specifications) |
-| Mechanical | [Dimensions and tolerances PDF](Mechanical/SCOUT%20PRO%20Mechanical%20Specification.pdf) · [1:1 housing STEP](Mechanical/SCOUT%20PRO.STEP) | [Mechanical & Dimensions](https://www.kalmixtech.com/blogs/doc-scout-series/mechanical) |
-| Interface | [USB-C and pinout PDF](Interface/SCOUT%20PRO%20Interface%20Specification.pdf) · [Reference schematic PNG](Interface/SCOUT%20PRO%20Interface%20Reference%20Schematic.png) | [Interface & Pinout](https://www.kalmixtech.com/blogs/doc-scout-series/interface) |
-| Protocol | [PAIR command reference PDF](Protocol/SCOUT%20PRO%20Protocol%20Reference.pdf) | [SCOUT PRO Protocol](https://www.kalmixtech.com/blogs/doc-scout-pro/protocol) |
+| **Technical specifications** | [Datasheet · PDF](Datasheet/SCOUT%20PRO%20Datasheet.pdf) | [Specifications](https://www.kalmixtech.com/blogs/doc-scout-pro/specifications) |
+| **Enclosure and mounting** | [Dimensions · PDF](Mechanical/SCOUT%20PRO%20Mechanical%20Specification.pdf) · [Housing · STEP](Mechanical/SCOUT%20PRO.STEP) | [Mechanical & Dimensions](https://www.kalmixtech.com/blogs/doc-scout-series/mechanical) |
+| **USB-C and pinout** | [Pinout · PDF](Interface/SCOUT%20PRO%20Interface%20Specification.pdf) · [Schematic · PNG](Interface/SCOUT%20PRO%20Interface%20Reference%20Schematic.png) | [Interface & Pinout](https://www.kalmixtech.com/blogs/doc-scout-series/interface) |
+| **Receiver protocol** | [PAIR reference · PDF](Protocol/SCOUT%20PRO%20Protocol%20Reference.pdf) | [Protocol](https://www.kalmixtech.com/blogs/doc-scout-pro/protocol) |
 
-The engineering PDFs carry the 2026-12-19 documentation revision. The STEP and reference schematic are the original engineering files.
+Engineering PDF revision: **2026-12-19**. See the [SCOUT Series hardware overview](https://www.kalmixtech.com/blogs/doc-scout-series/hardware-overview) for the enclosure, cable, and shared hardware.
 
-## Compliance files
+## Compliance
 
-| Document | PDF |
-| --- | --- |
-| FCC Supplier's Declaration of Conformity for SCOUT PRO | [Supplier declaration](Compliance/FCC%20Supplier%E2%80%98s%20Declaration%20of%20Conformity-SCOUT%20PRO.pdf) |
-| FCC laboratory attestation for SCOUT PRO and SCOUT | [Laboratory attestation](Compliance/FCC%20Certificate%20of%20Compliance%20-%20Lab%20Attestation.pdf) |
-| RoHS certificate listing SCOUT PRO and SCOUT | [RoHS certificate](Compliance/RoHS%20Certificate%20of%20Compliance.pdf) |
-| NDAA compliance statement for SCOUT PRO | [NDAA statement](Compliance/NDAA%20Compliance%20Statement-SCOUT%20PRO.pdf) |
+- **Supplier documents:** [FCC Supplier’s Declaration of Conformity](Compliance/FCC%20Supplier%E2%80%98s%20Declaration%20of%20Conformity-SCOUT%20PRO.pdf) · [NDAA compliance statement](Compliance/NDAA%20Compliance%20Statement-SCOUT%20PRO.pdf)
+- **Laboratory documents:** [FCC laboratory attestation](Compliance/FCC%20Certificate%20of%20Compliance%20-%20Lab%20Attestation.pdf) · [RoHS Certificate of Compliance](Compliance/RoHS%20Certificate%20of%20Compliance.pdf)
 
-For document scope, see [SCOUT PRO Certifications & Compliance](https://www.kalmixtech.com/blogs/doc-scout-pro/certifications).
+[See document scope and source PDFs](https://www.kalmixtech.com/blogs/doc-scout-pro/certifications).
 
 ## Setup and accessories
 
-- [Start with Android and SCOPE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-android)
-- [Start with Windows and TRACE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-windows)
-- [Get started with ROS 2](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-ros2)
-- [Tools and USB driver downloads](https://www.kalmixtech.com/blogs/doc-scout-series/tools-utilities)
-- [Pole Mounting Kit V1.0 files and assembly guide](https://www.kalmixtech.com/blogs/doc-scout-series/accessories)
+[Choose a setup path](https://www.kalmixtech.com/blogs/doc-scout-series/get-started) or go straight to the guide for your host.
+
+- **Android:** [Connect and verify the receiver with SCOPE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-android).
+- **Windows:** [Open the serial connection and check corrections with TRACE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-windows).
+- **ROS 2:** [Connect over Linux serial and follow the verified bridge workflow](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-ros2).
+
+[USB drivers and utilities](https://www.kalmixtech.com/blogs/doc-scout-series/tools-utilities) · [Pole Mounting Kit V1.0 downloads and assembly](https://www.kalmixtech.com/blogs/doc-scout-series/accessories)
