@@ -1,19 +1,23 @@
-<p align="left">
+<div align="center">
+
   <a href="https://www.kalmixtech.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="../Assets/KALMIX-Logo-dark.png">
-      <img src="../Assets/KALMIX-Logo.png" width="144" height="22" alt="Kalmix">
+      <img src="../Assets/KALMIX-Logo.png" width="240" alt="Kalmix">
     </picture>
   </a>
-</p>
 
 # SCOUT
 
-**L1/L5 RTK GNSS receiver** for evaluation, research, and static monitoring.
+*L1/L5 RTK GNSS receiver for evaluation, research, and static monitoring.*
 
 **Standard RTK** 1 Hz · **RTK + DR** 10 Hz with a 6-axis IMU.
 
-[Product overview](https://www.kalmixtech.com/blogs/doc-scout/scout-product-overview) · [Configurations &amp; pricing](https://www.kalmixtech.com/products/kalmix-scout?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_p01_readme01_v01) · [Compare receivers](https://www.kalmixtech.com/pages/gnss-receiver-guide?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_p01_readme02_v01#integrated-gnss-receivers) · [SCOUT PRO docs](../SCOUT-PRO/)
+[Engineering downloads](#engineering-downloads) · [Product overview](https://www.kalmixtech.com/blogs/doc-scout/scout-product-overview) · [Configurations &amp; pricing](https://www.kalmixtech.com/products/kalmix-scout?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_p01_readme01_v01) · [Compare receivers](https://www.kalmixtech.com/pages/gnss-receiver-guide?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_p01_readme02_v01#integrated-gnss-receivers) · [SCOUT PRO docs](../SCOUT-PRO/)
+
+</div>
+
+---
 
 ## Engineering downloads
 
@@ -47,4 +51,8 @@
 
 ---
 
+<div align="center">
+
 [KalmixTech on GitHub](https://github.com/KalmixTech) · [Hardware index](https://github.com/KalmixTech/Kalmix-Hardware#product-index) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_scout_p01_readme03_v01)
+
+</div>

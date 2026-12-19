@@ -1,19 +1,23 @@
-<p align="left">
+<div align="center">
+
   <a href="https://www.kalmixtech.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="../Assets/KALMIX-Logo-dark.png">
-      <img src="../Assets/KALMIX-Logo.png" width="144" height="22" alt="Kalmix">
+      <img src="../Assets/KALMIX-Logo.png" width="240" alt="Kalmix">
     </picture>
   </a>
-</p>
 
 # GUIDE K35
 
-**L1/L5 RTK GNSS module** for embedded and carrier-board integration.
+*L1/L5 RTK GNSS module for embedded and carrier-board integration.*
 
 **K35C** Standard RTK at 1 Hz · **K35E** RTK + dead reckoning at 10 Hz with an ST LSM6DSR IMU.
 
-[Product overview](https://www.kalmixtech.com/blogs/doc-guide/introduction-guide) · [Configurations &amp; pricing](https://www.kalmixtech.com/products/kalmix-guide-k35-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_gnss_modules_p02_readme01_v01) · [Compare modules](https://www.kalmixtech.com/pages/gnss-receiver-guide?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_gnss_modules_p02_readme02_v01#rtk-gnss-modules) · [NOMAD K16 docs](../NOMAD/)
+[Engineering downloads](#engineering-downloads) · [Product overview](https://www.kalmixtech.com/blogs/doc-guide/introduction-guide) · [Configurations &amp; pricing](https://www.kalmixtech.com/products/kalmix-guide-k35-gnss-module?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_gnss_modules_p02_readme01_v01) · [Compare modules](https://www.kalmixtech.com/pages/gnss-receiver-guide?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_gnss_modules_p02_readme02_v01#rtk-gnss-modules) · [NOMAD K16 docs](../NOMAD/)
+
+</div>
+
+---
 
 ## Engineering downloads
 
@@ -38,4 +42,8 @@ Start with the [hardware overview](https://www.kalmixtech.com/blogs/doc-guide/ha
 
 ---
 
+<div align="center">
+
 [KalmixTech on GitHub](https://github.com/KalmixTech) · [Hardware index](https://github.com/KalmixTech/Kalmix-Hardware#product-index) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_gnss_modules_p02_readme03_v01)
+
+</div>
