@@ -1,19 +1,23 @@
-<p align="left">
+<div align="center">
+
   <a href="https://www.kalmixtech.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="../Assets/KALMIX-Logo-dark.png">
-      <img src="../Assets/KALMIX-Logo.png" width="144" height="22" alt="Kalmix">
+      <img src="../Assets/KALMIX-Logo.png" width="240" alt="Kalmix">
     </picture>
   </a>
-</p>
 
 # ZENITH
 
-**Full-band active GNSS surveying antenna** for surveying, reference stations, and monitoring installations.
+*Full-band active GNSS surveying antenna for surveying, reference stations, and monitoring installations.*
 
 **RF connector** TNC-K female · **Antenna bias** 3.3–12 V DC · **Mount** 5/8″ × 11 BSW
 
-[Product overview](https://www.kalmixtech.com/blogs/doc-zenith/introduction) · [Pricing &amp; availability](https://www.kalmixtech.com/products/kalmix-zenith-antenna?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_zenith_p03_readme01_v01)
+[Engineering downloads](#engineering-downloads) · [Product overview](https://www.kalmixtech.com/blogs/doc-zenith/introduction) · [Pricing &amp; availability](https://www.kalmixtech.com/products/kalmix-zenith-antenna?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_zenith_p03_readme01_v01)
+
+</div>
+
+---
 
 ## Engineering downloads
 
@@ -36,4 +40,8 @@ Use a GNSS receiver with an external active-antenna input and a compatible bias 
 
 ---
 
+<div align="center">
+
 [KalmixTech on GitHub](https://github.com/KalmixTech) · [Hardware index](https://github.com/KalmixTech/Kalmix-Hardware#product-index) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation) · [Contact Kalmix](https://www.kalmixtech.com/pages/contact?utm_source=github&utm_medium=referral&utm_campaign=gh_hardware_evergreen&utm_content=company_20261219_zenith_p03_readme02_v01)
+
+</div>
