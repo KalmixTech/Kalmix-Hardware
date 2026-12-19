@@ -1,8 +1,8 @@
 # SCOUT PRO
 
-<img align="right" width="156" src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" alt="SCOUT PRO receiver with its integrated USB-C cable">
+<img align="right" width="112" src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" alt="SCOUT PRO receiver with its integrated USB-C cable">
 
-Dual-band RTK GNSS receiver for robotics and field integration, available in Standard RTK and RTK + DR configurations.
+Dual-band RTK receiver for robotics and field integration. Available in Standard RTK and RTK + DR.
 
 [View configurations](https://www.kalmixtech.com/products/kalmix-scout-pro) · [Product overview](https://www.kalmixtech.com/blogs/doc-scout-pro/scout-pro-product-overview) · [Contact support](https://www.kalmixtech.com/pages/contact)
 
@@ -10,12 +10,12 @@ Dual-band RTK GNSS receiver for robotics and field integration, available in Sta
 
 ## Engineering downloads
 
-| Reference | Download | Read online |
-| --- | --- | --- |
-| **Technical specifications** | [Datasheet · PDF](Datasheet/SCOUT%20PRO%20Datasheet.pdf) | [Specifications](https://www.kalmixtech.com/blogs/doc-scout-pro/specifications) |
-| **Enclosure and mounting** | [Dimensions · PDF](Mechanical/SCOUT%20PRO%20Mechanical%20Specification.pdf) · [Housing · STEP](Mechanical/SCOUT%20PRO.STEP) | [Mechanical & Dimensions](https://www.kalmixtech.com/blogs/doc-scout-series/mechanical) |
-| **USB-C and pinout** | [Pinout · PDF](Interface/SCOUT%20PRO%20Interface%20Specification.pdf) · [Schematic · PNG](Interface/SCOUT%20PRO%20Interface%20Reference%20Schematic.png) | [Interface & Pinout](https://www.kalmixtech.com/blogs/doc-scout-series/interface) |
-| **Receiver protocol** | [PAIR reference · PDF](Protocol/SCOUT%20PRO%20Protocol%20Reference.pdf) | [Protocol](https://www.kalmixtech.com/blogs/doc-scout-pro/protocol) |
+| Reference | Files and guides |
+| --- | --- |
+| **Specifications** | [Datasheet PDF](Datasheet/SCOUT%20PRO%20Datasheet.pdf) · [Specifications online](https://www.kalmixtech.com/blogs/doc-scout-pro/specifications) |
+| **Mechanical** | [Dimensions PDF](Mechanical/SCOUT%20PRO%20Mechanical%20Specification.pdf) · [Housing STEP](Mechanical/SCOUT%20PRO.STEP) · [Mechanical guide](https://www.kalmixtech.com/blogs/doc-scout-series/mechanical) |
+| **Interface** | [USB-C pinout PDF](Interface/SCOUT%20PRO%20Interface%20Specification.pdf) · [Schematic PNG](Interface/SCOUT%20PRO%20Interface%20Reference%20Schematic.png) · [Interface guide](https://www.kalmixtech.com/blogs/doc-scout-series/interface) |
+| **Protocol** | [PAIR reference PDF](Protocol/SCOUT%20PRO%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-scout-pro/protocol) |
 
 Engineering PDF revision: **2026-12-19**. See the [SCOUT Series hardware overview](https://www.kalmixtech.com/blogs/doc-scout-series/hardware-overview) for the enclosure, cable, and shared hardware.
 
