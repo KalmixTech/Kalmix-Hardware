@@ -1,5 +1,10 @@
 <p align="left">
-  <a href="https://www.kalmixtech.com/"><img src="../Assets/KALMIX-Logo.png" width="144" height="22" alt="Kalmix"></a>
+  <a href="https://www.kalmixtech.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../Assets/KALMIX-Logo-dark.png">
+      <img src="../Assets/KALMIX-Logo.png" width="144" height="22" alt="Kalmix">
+    </picture>
+  </a>
 </p>
 
 # SCOUT
