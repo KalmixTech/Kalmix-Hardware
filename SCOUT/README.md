@@ -1,0 +1,49 @@
+<p align="left">
+  <a href="https://www.kalmixtech.com/"><img src="../Assets/KALMIX-Logo.png" width="144" height="22" alt="Kalmix"></a>
+</p>
+
+# SCOUT
+
+**L1/L5 RTK GNSS receiver** for evaluation, research, and static monitoring. Available in Standard RTK and RTK + DR.
+
+[Product overview](https://www.kalmixtech.com/blogs/doc-scout/scout-product-overview) · [Configurations &amp; pricing](https://www.kalmixtech.com/products/kalmix-scout) · [Technical support](https://www.kalmixtech.com/pages/contact)
+
+## Engineering downloads
+
+| Reference | Files and online guides |
+| :--- | :--- |
+| **Specifications** | [Datasheet PDF](Datasheet/SCOUT%20Datasheet.pdf) · [Specifications online](https://www.kalmixtech.com/blogs/doc-scout/specifications) |
+| **Mechanical** | [Dimensions PDF](Mechanical/SCOUT%20Mechanical%20Specification.pdf) · [Housing STEP](Mechanical/SCOUT.STEP) · [Mechanical guide](https://www.kalmixtech.com/blogs/doc-scout-series/mechanical) |
+| **Interface** | [USB-C pinout PDF](Interface/SCOUT%20Interface%20Specification.pdf) · [Schematic PNG](Interface/SCOUT%20Interface%20Reference%20Schematic.png) · [Interface guide](https://www.kalmixtech.com/blogs/doc-scout-series/interface) |
+| **Protocol** | [POLCFG reference PDF](Protocol/SCOUT%20Protocol%20Reference.pdf) · [Protocol guide](https://www.kalmixtech.com/blogs/doc-scout/protocol) |
+
+**Engineering PDF revision** · 2026-12-19
+
+## Compliance
+
+- **Supplier documents** · [FCC Supplier’s Declaration of Conformity](Compliance/FCC%20Supplier%27s%20Declaration%20of%20Conformity-SCOUT.pdf) · [NDAA compliance statement](Compliance/NDAA%20Compliance%20Statement-SCOUT.pdf)
+- **Laboratory documents** · [FCC laboratory attestation](Compliance/FCC%20Certificate%20of%20Compliance%20-%20Lab%20Attestation.pdf) · [RoHS Certificate of Compliance](Compliance/RoHS%20Certificate%20of%20Compliance.pdf)
+
+[See document scope and source PDFs](https://www.kalmixtech.com/blogs/doc-scout/certifications).
+
+## Setup
+
+[Choose a setup path](https://www.kalmixtech.com/blogs/doc-scout-series/get-started) or go straight to the guide for your host.
+
+- **Android** · [Connect and verify the receiver with SCOPE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-android).
+- **Windows** · [Open the serial connection and check corrections with TRACE](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-windows).
+- **ROS 2** · [Connect over Linux serial and follow the verified bridge workflow](https://www.kalmixtech.com/blogs/doc-scout-series/start-with-ros2).
+
+[USB drivers and utilities](https://www.kalmixtech.com/blogs/doc-scout-series/tools-utilities)
+
+## Mounting and accessories
+
+[Shared SCOUT Series hardware](https://www.kalmixtech.com/blogs/doc-scout-series/hardware-overview) · [Pole Mounting Kit V1.0 downloads and assembly](https://www.kalmixtech.com/blogs/doc-scout-series/accessories)
+
+<p align="left">
+  <img src="https://cdn.shopify.com/s/files/1/0804/7040/9458/files/SCOUT_P1_1600_1600.jpg?v=1779879582&amp;width=480" width="128" height="128" alt="SCOUT receiver with its integrated USB-C cable">
+</p>
+
+---
+
+[KalmixTech on GitHub](https://github.com/KalmixTech) · [Hardware index](https://github.com/KalmixTech/Kalmix-Hardware#product-index) · [Kalmix Documentation](https://www.kalmixtech.com/pages/documentation)
