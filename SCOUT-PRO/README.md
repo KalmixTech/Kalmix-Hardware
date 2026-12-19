@@ -1,12 +1,11 @@
 <p>
+  <img align="right" width="112" src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" alt="SCOUT PRO receiver with its integrated USB-C cable">
   <a href="https://www.kalmixtech.com/">
     <img src="../Assets/KALMIX-Logo.png" width="160" height="25" alt="Kalmix">
   </a>
 </p>
 
 # SCOUT PRO
-
-<img align="right" width="112" src="https://www.kalmixtech.com/cdn/shop/files/SCOUT_1-1.webp?v=1779021834&amp;width=480" alt="SCOUT PRO receiver with its integrated USB-C cable">
 
 Dual-band RTK receiver for robotics and field integration. Available in Standard RTK and RTK + DR.
 
